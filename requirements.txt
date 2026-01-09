@@ -1,0 +1,10 @@
+# Sprint 1: Foundation & Connectivity Dependencies
+alpaca-py
+pydantic-settings
+python-dotenv
+sqlalchemy
+psycopg2-binary
+psycopg[binary]
+pgvector
+structlog
+pytest
